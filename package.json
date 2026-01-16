@@ -1,5 +1,5 @@
 {
-  "name": "input-otp-native",
+  "name": "input-otp",
   "version": "0.5.0",
   "description": "One time passcode Input For React Native/Expo. Unstyled and fully customizable.",
   "source": "./src/index.tsx",
